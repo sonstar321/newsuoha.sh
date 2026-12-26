@@ -1139,8 +1139,8 @@ proxies:
 EOF
 
     local proxy_names=()
-    local opt_domains=("cf.090227.xyz" "cloudflare.182682.xyz" "yg1.ygkkk.dpdns.org" "cf.877774.xyz" "skk.moe")
-    local opt_labels=("优选cf.090227" "优选182682" "优选yg" "优选877774" "优选skk.moe")
+    local opt_domains=("cf.090227.xyz" "cloudflare.182682.xyz" "172.64.52.208" "cf.877774.xyz" "skk.moe")
+    local opt_labels=("优选cf.090227" "优选182682" "优选自选" "优选877774" "优选skk.moe")
 
     local argo_domains=("$argo_domain" "${opt_domains[@]}")
     local argo_labels=("默认Argo" "${opt_labels[@]}")
